@@ -30,7 +30,7 @@ const AboutSection = () => {
                 <p>
                   My passion lies in transforming ideas into interactive digital experiences 
                   that users love. I believe great web development is the perfect blend of 
-                  creativity, technical skill, and user-centered thinking.
+                  creativity, technical skill, and user centered thinking.
                 </p>
                 
                 <p>
